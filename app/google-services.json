@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "338115925103",
+    "project_id": "newsapp-448e2",
+    "storage_bucket": "newsapp-448e2.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:338115925103:android:8b22f22c344982bce8699a",
+        "android_client_info": {
+          "package_name": "br.imd.ufrn.newsapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "338115925103-foml6ckm1cie61rovuk0kghdnspo41n2.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": ""
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "338115925103-foml6ckm1cie61rovuk0kghdnspo41n2.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

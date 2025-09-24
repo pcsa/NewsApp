@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">NewsApp</string>
+    <string name="title_activity_login">LoginActivity</string>
+    <string name="prompt_email">Email</string>
+    <string name="prompt_password">Password</string>
+    <string name="action_sign_in">Sign in or register</string>
+    <string name="action_sign_in_short">Sign in</string>
+    <string name="welcome">"Welcome !"</string>
+    <string name="invalid_username">Not a valid username</string>
+    <string name="invalid_password">Password must be >5 characters</string>
+    <string name="login_failed">"Login failed"</string>
+    <string name="sign_up">Sign Up</string>
+    <string name="mail_address">Email</string>
+    <string name="password">Senha</string>
+    <string name="ok">OK</string>
+    <string name="already_a_member">Already member</string>
+    <string name="login">Login</string>
+    <string name="forgot_password">Forgot password?</string>
+    <string name="register">Register</string>
+    <string name="username">Name</string>
+    <string name="reset_password">Reset Password</string>
+    <string name="filter_readed">Only new news</string>
+    <string name="logout">Logout</string>
+    <string name="head_news">News headlines</string>
+    <string name="sample_button">Button</string>
+    <string name="sample_text">Place holder</string>
+    <string name="sample_head">Head</string>
+    <string name="sample_sub_title">SubTitle</string>
+    <string name="sample_date">Date</string>
+    <string name="share_invite">Send Invite</string>
+</resources>
